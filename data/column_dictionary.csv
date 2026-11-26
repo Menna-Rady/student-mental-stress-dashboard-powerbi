@@ -1,0 +1,25 @@
+theme,column,meaning,type,range_or_values,mean_or_mode
+Demographics,Student ID,Row identifier. Not published.,string,760 unique codes,Not published
+Demographics,Age,Student age in years.,Int64,18-30,mean 23.92
+Demographics,Gender,Gender label in the survey.,string,"Male, Female, Not Specified",Male (353)
+Lifestyle,Academic Performance (GPA),"Grade point average, stored as a whole number.",Int64,0-4,mean 2.00
+Lifestyle,Study Hours Per Week,Reported study time each week.,Int64,0-60,mean 29.13
+Lifestyle,Social Media Usage (Hours per day),Reported social media time each day.,Int64,0-8,mean 4.23
+Lifestyle,Sleep Duration (Hours per night),Reported sleep time each night.,Int64,4-12,mean 8.09
+Lifestyle,Physical Exercise (Hours per week),Reported exercise time each week.,Int64,0-10,mean 4.93
+Lifestyle,Diet Quality,Coded answer about diet.,Int64,1-5,mean 3.04
+Stress factors,Financial Stress,Coded answer about money pressure.,Int64,1-5,mean 3.02
+Stress factors,Peer Pressure,Coded answer about peer pressure.,Int64,1-5,mean 2.98
+Stress factors,Relationship Stress,Coded answer about relationship pressure.,Int64,1-5,mean 2.96
+Stress factors,Mental Stress Level,Self-rated stress level. Main measure.,Int64,1-10,mean 5.36
+Stress factors,Cognitive Distortions,Coded answer about thought patterns.,Int64,1-5,mean 3.01
+Support and coping,Family Support  ,Coded answer about family support.,Int64,1-5,mean 2.97
+Support and coping,Counseling Attendance,Whether counseling was attended.,string,"No, Yes",No (387)
+Support and coping,Stress Coping Mechanisms,Main coping method named.,string,"Reading, Travelling, Yoga, Social Media Engagement, Walking or Nature Walks, Watching Sports, Meditation, Spending Time Alone, Exercise, Talking to Friends",Reading (91)
+Health,Medical Condition,Yes/No answer about a medical condition.,string,"No, Yes",No (407)
+Health,Family Mental Health History,Yes/No answer about family history.,string,"Yes, No",Yes (384)
+Health,Substance Use,Coded answer about substance use.,Int64,1-5,mean 3.00
+Helper columns,total male,Flag for Male rows.,Int64,0-1,mean 0.46
+Helper columns,total female,Flag for Female rows.,Int64,0-1,mean 0.44
+Helper columns,Not Specified,Flag for Not Specified rows.,Int64,0-1,mean 0.09
+Helper columns,Custom,"Counter column, equal to 1 on every row.",Int64,1-1,mean 1.00

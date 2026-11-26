@@ -1,0 +1,45 @@
+grouping,category,students,avg_stress
+Overall,All students,760,5.36
+Gender,Female,336,5.35
+Gender,Male,353,5.32
+Gender,Not Specified,71,5.65
+Age Group,18-21,245,5.55
+Age Group,22-25,239,5.28
+Age Group,26-30,276,5.27
+Coping Mechanism,Exercise,65,5.52
+Coping Mechanism,Meditation,76,5.41
+Coping Mechanism,Reading,91,5.4
+Coping Mechanism,Social Media Engagement,79,5.33
+Coping Mechanism,Spending Time Alone,67,5.34
+Coping Mechanism,Talking to Friends,60,5.73
+Coping Mechanism,Travelling,85,4.53
+Coping Mechanism,Walking or Nature Walks,79,5.29
+Coping Mechanism,Watching Sports,78,5.35
+Coping Mechanism,Yoga,80,5.9
+Counseling Attendance,No,387,5.5
+Counseling Attendance,Yes,373,5.22
+Family Mental Health History,No,376,5.36
+Family Mental Health History,Yes,384,5.36
+Medical Condition,No,407,5.29
+Medical Condition,Yes,353,5.45
+Sleep Band,4-6 h,239,5.16
+Sleep Band,7-8 h,173,5.1
+Sleep Band,9-10 h,162,5.83
+Sleep Band,11-12 h,186,5.46
+Study Band,0-10 h,154,5.61
+Study Band,11-20 h,125,5.54
+Study Band,21-30 h,117,5.51
+Study Band,31-40 h,120,5.39
+Study Band,41-60 h,244,5.03
+Exercise Band,0-2 h,205,5.53
+Exercise Band,3-5 h,220,5.56
+Exercise Band,6-8 h,209,4.98
+Exercise Band,9-10 h,126,5.39
+Social Media Band,0-2 h,231,5.34
+Social Media Band,3-5 h,252,5.27
+Social Media Band,6-8 h,277,5.47
+Substance Use,1,146,5.38
+Substance Use,2,150,5.6
+Substance Use,3,167,5.23
+Substance Use,4,155,5.34
+Substance Use,5,142,5.27
