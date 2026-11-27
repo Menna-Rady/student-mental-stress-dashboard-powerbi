@@ -1,7 +1,6 @@
 <div align="center">
   <h1>Student Mental Stress Dashboard</h1>
   <p><em>A first Power BI project about student mental stress and coping</em></p>
-  <p>Capital University in Cairo, Egypt</p>
   <img src="video/project-intro.gif" width="100%">
   <p><a href="video/project-intro.mp4"><strong>▶ Watch or download the original intro video (MP4)</strong></a></p>
 </div>
@@ -28,7 +27,7 @@
 
 ## 1. Project Introduction
 
-This repository presents my **first Power BI project**. It is an interactive report about mental stress among students at Capital University in Cairo, Egypt.
+This repository presents my **first Power BI project**. It is an interactive report about student mental stress and coping.
 
 The project looks at one question in a simple way: **how do students rate their stress, and what patterns can we see in the data?** The report has two data pages with KPI cards, gauges, charts and slicers.
 
@@ -40,9 +39,11 @@ The two images in this README are real exports of the two dashboard pages. They 
 
 ## 2. Project Background
 
-The project studies **student mental stress** at Capital University in Cairo, Egypt. It focuses on understanding stress through data analysis.
+The project studies **student mental stress** through data analysis. It focuses on group-level patterns in one small file.
 
 The Power BI file contains one table with **760 rows and 24 original columns**. I describe this as the data used in the report. I do **not** claim that this is a full survey method, a sample size from a study, or a set of survey questions designed by me. The PBIX does not say who collected the data, when it was collected, or how consent was handled.
+
+**Kaggle source note:** Kaggle link: `<PASTE KAGGLE LINK HERE>`. Title: not verified. Author: not verified. License: not verified. The link is a placeholder, so the dataset was not downloaded and no raw file was added.
 
 The main measure is the column **Mental Stress Level**, a self-rated score from **1 to 10** with an average of **5.36**. Other columns describe age, gender, study time, sleep, coping methods, counseling attendance and several coded answers.
 
@@ -63,6 +64,8 @@ I also wanted to practise explaining data, not only building visuals. That is wh
 ## 4. About the Dataset
 
 The data is stored in one table called `Student_Mental_Stress_and_Coping_Mechanisms`. It has **760 rows**, **24 original columns**, **0 missing cells**, **0 full duplicate rows** and **0 duplicate student IDs**.
+
+**Kaggle source note:** Kaggle link: `<PASTE KAGGLE LINK HERE>`. Title: not verified. Author: not verified. License: not verified. The link is a placeholder, so the dataset was not downloaded and no raw file was added.
 
 The file has no data dictionary. The meanings below are based on the column names and the values stored in the PBIX. Several columns are coded answers from 1 to 5. The file does not explain the direction of those codes, so I do not assume that a higher number always means "more" of something.
 
@@ -143,6 +146,8 @@ All preparation steps below are verifiable in the Power Query code inside the PB
 4. Six gender labels were replaced with one label, **Not Specified**: Genderfluid, Agender, Bigender, Polygender, Genderqueer and Non-binary.
 5. Four helper columns were added: `total male`, `total female`, `Not Specified` and `Custom`. `Custom` is the sum of the three gender flags, so it is 1 on every row after the label cleanup.
 6. The helper columns were set to whole-number types.
+
+**Kaggle source note:** Kaggle link: `<PASTE KAGGLE LINK HERE>`. Title: not verified. Author: not verified. License: not verified. The supplied link is a placeholder; the raw dataset was not downloaded because the link and redistribution license cannot be verified.
 
 I checked the **Power Query M code directly** in the original PBIX. `Student ID` was promoted as a header, given the text type and **kept** in the table. There is no `Table.RemoveColumns` step for it and no anonymising step. It was also used as a slicer in the original report. I did not remove it from the original project; I simply did not publish the original file.
 
@@ -261,7 +266,7 @@ The grouped averages and counts are in [`data/student_mental_stress_aggregated.c
 
 3. **Counseling shows a small gap.** Students who attended counseling average **5.22** (373 students). Students who did not average **5.50** (387 students). The test gives **p = 0.17**, so this gap is not statistically clear.
 
-4. **Sleep bands show a pattern.** Students reporting **9-10 hours** average **5.83**, while **7-8 hours** average **5.10**. The bands were created for this analysis, not stored in the PBIX. The result is **p = 0.077**, above the corrected threshold.
+4. **Sleep bands: no statistically clear pattern** (p = 0.077). Students reporting **9-10 hours** average **5.83**, while **7-8 hours** average **5.10**. The bands were created for this analysis, not stored in the PBIX. The result is above the corrected threshold.
 
 5. **Gender groups are close.** The dashboard averages above are close. The Python group test gives **p = 0.69**, so there is no clear difference.
 
