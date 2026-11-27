@@ -362,19 +362,19 @@ These diagrams describe the **proposed improved design only**. They are document
 
 ![Proposed context data flow diagram](improvements/diagrams/dfd-context/dfd-context.png)
 
-**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/dfd-context/dfd-context.drawio) · [SVG](improvements/diagrams/dfd-context/dfd-context.svg)
+**Proposed improved design, not part of the original PBIX.** Source: [All-Diagrams.drawio](improvements/diagrams/All-Diagrams.drawio) · [dfd-context.drawio](improvements/diagrams/dfd-context.drawio) · [SVG](improvements/diagrams/dfd-context/dfd-context.svg)
 
 ### 13.2 DFD Level 0
 
 ![Proposed level 0 data flow diagram](improvements/diagrams/dfd-level-0/dfd-level-0.png)
 
-**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/dfd-level-0/dfd-level-0.drawio) · [SVG](improvements/diagrams/dfd-level-0/dfd-level-0.svg)
+**Proposed improved design, not part of the original PBIX.** Source: [All-Diagrams.drawio](improvements/diagrams/All-Diagrams.drawio) · [dfd-level-0.drawio](improvements/diagrams/dfd-level-0.drawio) · [SVG](improvements/diagrams/dfd-level-0/dfd-level-0.svg)
 
 ### 13.3 DFD Level 1
 
 ![Proposed level 1 data flow diagram](improvements/diagrams/dfd-level-1/dfd-level-1.png)
 
-**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/dfd-level-1/dfd-level-1.drawio) · [SVG](improvements/diagrams/dfd-level-1/dfd-level-1.svg)
+**Proposed improved design, not part of the original PBIX.** Source: [All-Diagrams.drawio](improvements/diagrams/All-Diagrams.drawio) · [dfd-level-1.drawio](improvements/diagrams/dfd-level-1.drawio) · [SVG](improvements/diagrams/dfd-level-1/dfd-level-1.svg)
 
 The DFDs are balanced: context `0` has **2 inputs / 2 outputs**; Level 0 has the same **2 inputs / 2 outputs** across the system boundary; process `2.0` has **2 inputs / 2 outputs**; and its Level 1 decomposition has **2 inputs / 2 outputs**.
 
@@ -382,30 +382,30 @@ The DFDs are balanced: context `0` has **2 inputs / 2 outputs**; Level 0 has the
 
 ![Proposed star schema](improvements/diagrams/star-schema/star-schema.png)
 
-**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/star-schema/star-schema.drawio) · [SVG](improvements/diagrams/star-schema/star-schema.svg) · [explanation](improvements/star-schema/README.md)
+**Proposed improved design, not part of the original PBIX.** Source: [All-Diagrams.drawio](improvements/diagrams/All-Diagrams.drawio) · [star-schema.drawio](improvements/diagrams/star-schema.drawio) · [SVG](improvements/diagrams/star-schema/star-schema.svg) · [explanation](improvements/star-schema/README.md)
 
 ### 13.5 Use Case
 
 ![Proposed use case diagram](improvements/diagrams/use-case/use-case.png)
 
-**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/use-case/use-case.drawio) · [SVG](improvements/diagrams/use-case/use-case.svg)
+**Proposed improved design, not part of the original PBIX.** Source: [All-Diagrams.drawio](improvements/diagrams/All-Diagrams.drawio) · [use-case.drawio](improvements/diagrams/use-case.drawio) · [SVG](improvements/diagrams/use-case/use-case.svg)
 
 ### 13.6 Class Diagram
 
 ![Proposed class diagram](improvements/diagrams/class-diagram/class-diagram.png)
 
-**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/class-diagram/class-diagram.drawio) · [SVG](improvements/diagrams/class-diagram/class-diagram.svg)
+**Proposed improved design, not part of the original PBIX.** Source: [All-Diagrams.drawio](improvements/diagrams/All-Diagrams.drawio) · [class-diagram.drawio](improvements/diagrams/class-diagram.drawio) · [SVG](improvements/diagrams/class-diagram/class-diagram.svg)
 
 ### 13.7 Activity Diagram
 
 ![Proposed activity diagram](improvements/diagrams/activity-diagram/activity-diagram.png)
 
-**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/activity-diagram/activity-diagram.drawio) · [SVG](improvements/diagrams/activity-diagram/activity-diagram.svg)
+**Proposed improved design, not part of the original PBIX.** Source: [All-Diagrams.drawio](improvements/diagrams/All-Diagrams.drawio) · [activity-diagram.drawio](improvements/diagrams/activity-diagram.drawio) · [SVG](improvements/diagrams/activity-diagram/activity-diagram.svg)
 
 ### 13.8 Entity Relationship Diagram
 
 ![Proposed entity relationship diagram](improvements/diagrams/erd/erd.png)
 
-**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/erd/erd.drawio) · [SVG](improvements/diagrams/erd/erd.svg)
+**Proposed improved design, not part of the original PBIX.** Source: [All-Diagrams.drawio](improvements/diagrams/All-Diagrams.drawio) · [erd.drawio](improvements/diagrams/erd.drawio) · [SVG](improvements/diagrams/erd/erd.svg)
 
 The underlying schema and dictionary are in [`improvements/database`](improvements/database). The transformation example reads a **private** source and writes only to an ignored local folder; no individual rows are published.

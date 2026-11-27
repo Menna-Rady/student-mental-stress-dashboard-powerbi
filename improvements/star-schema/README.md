@@ -40,4 +40,4 @@ The second measure is a weighted mean. Simply averaging `avg_stress` across uneq
 
 The original helper columns `total male`, `total female`, `Not Specified` and `Custom` acted as counters because DAX measures were not used yet. In this proposed model, counts and averages come from measures, and repeated labels come from dimensions. That is a design improvement, not a change to the original PBIX.
 
-See the [Draw.io source](../diagrams/star-schema/star-schema.drawio), the [PNG](../diagrams/star-schema/star-schema.png) and the [SVG](../diagrams/star-schema/star-schema.svg). The [ERD](../../README.md#138-entity-relationship-diagram) shows the related private normalized design.
+See [All-Diagrams.drawio](../diagrams/All-Diagrams.drawio), the single-page [star-schema.drawio](../diagrams/star-schema.drawio), the [PNG](../diagrams/star-schema/star-schema.png) and the [SVG](../diagrams/star-schema/star-schema.svg). The [ERD](../../README.md#138-entity-relationship-diagram) shows the related private normalized design.
