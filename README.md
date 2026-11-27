@@ -176,7 +176,7 @@ A **star schema** is a different, analytics-friendly design. A fact table holds 
 
 **Proposed improved design, not part of the original PBIX.** The normalized design in [`improvements/database`](improvements/database) would replace the flat table with a private `student_response` fact and small dimension tables. It uses a new surrogate `student_sk`, not the original `Student ID`, and individual rows are never published. The star schema in [`improvements/star-schema`](improvements/star-schema) would use aggregate rows with a grain of one row per reported group and measures for `students` and `avg_stress`. None of these tables, keys, relationships or measures exist in the original PBIX.
 
-The seven proposed design diagrams are shown in [section 13](#13-proposed-improved-design-diagrams).
+The eight proposed design diagrams are shown in [section 13](#13-proposed-improved-design-diagrams).
 
 ---
 
@@ -328,7 +328,7 @@ I want to be clear about what is old and what is new:
 | One flat table, helper columns, no DAX measures, no relationships. | A written explanation of 1NF, 2NF and 3NF applied to that table. |
 | Real two-page dashboard and the original intro video. | An animated GIF generated from that video and this README. |
 | Original PBIX with `Student ID` and 760 individual rows, kept private. | A privacy-safe aggregate PBIX with no IDs and no individual rows. |
-| No star schema or normalized database. | Proposed SQL schema, data dictionary, transformation script, star-schema explanation and seven diagrams. |
+| No star schema or normalized database. | Proposed SQL schema, data dictionary, transformation script, star-schema explanation and eight course-notation diagrams. |
 
 I did **not** rebuild or replace the original report with a v2 product. The proposed design files are documentation and examples only.
 
@@ -340,7 +340,7 @@ I did **not** rebuild or replace the original report with a v2 product. The prop
 - **Power Query** — CSV load, type changes, gender label cleanup and helper columns.
 - **DAX** — not used in the original file; no measures or calculated columns.
 - **Python** — pandas, SciPy and PBIXRay to verify numbers and run tests. The results are published in [`data/statistical_summary.csv`](data/statistical_summary.csv).
-- **Mermaid** — the seven proposed design diagrams in section 13.
+- **draw.io** — editable `.drawio` sources exported to SVG and PNG for the eight proposed design diagrams in section 13; slide figures were checked with rendered-page OCR.
 - **GitHub** — project presentation and version control.
 
 **Design style:** deep navy, muted blue and warm cream, following the Velvet Data Atelier — Blue Evolution style.
@@ -351,48 +351,56 @@ I did **not** rebuild or replace the original report with a v2 product. The prop
 
 ## 13. Proposed Improved Design Diagrams
 
-These diagrams describe the **proposed improved design only**. They are documentation for a possible future rebuild; they are not screenshots of the original dashboard and they do not describe tables or relationships that exist in the original PBIX.
+These diagrams describe the **proposed improved design only**. They are documentation for a possible future rebuild; they are not screenshots of the original dashboard and they do not describe tables or relationships that exist in the original PBIX. The symbols follow the course rules in [`NOTATION-CHECKLIST.md`](improvements/diagrams/NOTATION-CHECKLIST.md); the earlier diagrams and their corrections are recorded in [`AUDIT.md`](improvements/diagrams/AUDIT.md).
 
-### 13.1 Star Schema
+### 13.1 DFD Context Diagram
 
-![Proposed star schema](improvements/diagrams/star-schema/star-schema.png)
+![Proposed context data flow diagram](improvements/diagrams/dfd-context/dfd-context.png)
 
-**Proposed improved design, not part of the original PBIX.** Source: [Mermaid](improvements/diagrams/star-schema/star-schema.mmd) · [SVG](improvements/diagrams/star-schema/star-schema.svg) · [explanation](improvements/star-schema/README.md)
+**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/dfd-context/dfd-context.drawio) · [SVG](improvements/diagrams/dfd-context/dfd-context.svg)
 
-### 13.2 Use Case
-
-![Proposed use case diagram](improvements/diagrams/use-case/use-case.png)
-
-**Proposed improved design, not part of the original PBIX.** Source: [Mermaid](improvements/diagrams/use-case/use-case.mmd) · [SVG](improvements/diagrams/use-case/use-case.svg)
-
-### 13.3 DFD Level 0
+### 13.2 DFD Level 0
 
 ![Proposed level 0 data flow diagram](improvements/diagrams/dfd-level-0/dfd-level-0.png)
 
-**Proposed improved design, not part of the original PBIX.** Source: [Mermaid](improvements/diagrams/dfd-level-0/dfd-level-0.mmd) · [SVG](improvements/diagrams/dfd-level-0/dfd-level-0.svg)
+**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/dfd-level-0/dfd-level-0.drawio) · [SVG](improvements/diagrams/dfd-level-0/dfd-level-0.svg)
 
-### 13.4 DFD Level 1
+### 13.3 DFD Level 1
 
 ![Proposed level 1 data flow diagram](improvements/diagrams/dfd-level-1/dfd-level-1.png)
 
-**Proposed improved design, not part of the original PBIX.** Source: [Mermaid](improvements/diagrams/dfd-level-1/dfd-level-1.mmd) · [SVG](improvements/diagrams/dfd-level-1/dfd-level-1.svg)
+**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/dfd-level-1/dfd-level-1.drawio) · [SVG](improvements/diagrams/dfd-level-1/dfd-level-1.svg)
 
-### 13.5 Class Diagram
+The DFDs are balanced: context `0` has **2 inputs / 2 outputs**; Level 0 has the same **2 inputs / 2 outputs** across the system boundary; process `2.0` has **2 inputs / 2 outputs**; and its Level 1 decomposition has **2 inputs / 2 outputs**.
+
+### 13.4 Star Schema
+
+![Proposed star schema](improvements/diagrams/star-schema/star-schema.png)
+
+**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/star-schema/star-schema.drawio) · [SVG](improvements/diagrams/star-schema/star-schema.svg) · [explanation](improvements/star-schema/README.md)
+
+### 13.5 Use Case
+
+![Proposed use case diagram](improvements/diagrams/use-case/use-case.png)
+
+**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/use-case/use-case.drawio) · [SVG](improvements/diagrams/use-case/use-case.svg)
+
+### 13.6 Class Diagram
 
 ![Proposed class diagram](improvements/diagrams/class-diagram/class-diagram.png)
 
-**Proposed improved design, not part of the original PBIX.** Source: [Mermaid](improvements/diagrams/class-diagram/class-diagram.mmd) · [SVG](improvements/diagrams/class-diagram/class-diagram.svg)
+**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/class-diagram/class-diagram.drawio) · [SVG](improvements/diagrams/class-diagram/class-diagram.svg)
 
-### 13.6 Activity Diagram
+### 13.7 Activity Diagram
 
 ![Proposed activity diagram](improvements/diagrams/activity-diagram/activity-diagram.png)
 
-**Proposed improved design, not part of the original PBIX.** Source: [Mermaid](improvements/diagrams/activity-diagram/activity-diagram.mmd) · [SVG](improvements/diagrams/activity-diagram/activity-diagram.svg)
+**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/activity-diagram/activity-diagram.drawio) · [SVG](improvements/diagrams/activity-diagram/activity-diagram.svg)
 
-### 13.7 Entity Relationship Diagram
+### 13.8 Entity Relationship Diagram
 
 ![Proposed entity relationship diagram](improvements/diagrams/erd/erd.png)
 
-**Proposed improved design, not part of the original PBIX.** Source: [Mermaid](improvements/diagrams/erd/erd.mmd) · [SVG](improvements/diagrams/erd/erd.svg)
+**Proposed improved design, not part of the original PBIX.** Source: [Draw.io](improvements/diagrams/erd/erd.drawio) · [SVG](improvements/diagrams/erd/erd.svg)
 
 The underlying schema and dictionary are in [`improvements/database`](improvements/database). The transformation example reads a **private** source and writes only to an ignored local folder; no individual rows are published.

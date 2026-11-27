@@ -14,7 +14,9 @@ This folder documents ideas I would use if I rebuilt the project today. It is **
 | [`star-schema/README.md`](star-schema/README.md) | Star-schema grain, dimensions and measures for aggregate reporting. |
 | [`analysis/validate.py`](analysis/validate.py) | Checks the already-published aggregate and statistical CSVs. |
 | [`analysis/insights.py`](analysis/insights.py) | Prints responsible group-level insights from the safe published CSV. |
-| [`diagrams/`](diagrams) | Seven diagrams, each with a `.mmd` source plus rendered `.png` and `.svg`. |
+| [`diagrams/`](diagrams) | Eight diagrams, each with an editable `.drawio` source plus rendered `.png` and `.svg`. |
+| [`diagrams/NOTATION-CHECKLIST.md`](diagrams/NOTATION-CHECKLIST.md) | Course notation rules checked against the lecture slides. |
+| [`diagrams/AUDIT.md`](diagrams/AUDIT.md) | What was wrong in the earlier diagrams and how each was redrawn. |
 
 ## Privacy rules
 
@@ -25,14 +27,15 @@ This folder documents ideas I would use if I rebuilt the project today. It is **
 
 ## Diagrams
 
-Each diagram below is a proposed design artefact, shown in the [main README](../README.md#13-proposed-improved-design-diagrams).
+Each diagram below is a proposed design artefact, shown in the [main README](../README.md#13-proposed-improved-design-diagrams). The symbols follow [`diagrams/NOTATION-CHECKLIST.md`](diagrams/NOTATION-CHECKLIST.md); corrections are recorded in [`diagrams/AUDIT.md`](diagrams/AUDIT.md).
 
 | Diagram | Source | Rendered |
 | --- | --- | --- |
-| Star Schema | [MMD](diagrams/star-schema/star-schema.mmd) | [PNG](diagrams/star-schema/star-schema.png) · [SVG](diagrams/star-schema/star-schema.svg) |
-| Use Case | [MMD](diagrams/use-case/use-case.mmd) | [PNG](diagrams/use-case/use-case.png) · [SVG](diagrams/use-case/use-case.svg) |
-| DFD Level 0 | [MMD](diagrams/dfd-level-0/dfd-level-0.mmd) | [PNG](diagrams/dfd-level-0/dfd-level-0.png) · [SVG](diagrams/dfd-level-0/dfd-level-0.svg) |
-| DFD Level 1 | [MMD](diagrams/dfd-level-1/dfd-level-1.mmd) | [PNG](diagrams/dfd-level-1/dfd-level-1.png) · [SVG](diagrams/dfd-level-1/dfd-level-1.svg) |
-| Class | [MMD](diagrams/class-diagram/class-diagram.mmd) | [PNG](diagrams/class-diagram/class-diagram.png) · [SVG](diagrams/class-diagram/class-diagram.svg) |
-| Activity | [MMD](diagrams/activity-diagram/activity-diagram.mmd) | [PNG](diagrams/activity-diagram/activity-diagram.png) · [SVG](diagrams/activity-diagram/activity-diagram.svg) |
-| ERD | [MMD](diagrams/erd/erd.mmd) | [PNG](diagrams/erd/erd.png) · [SVG](diagrams/erd/erd.svg) |
+| DFD Context | [Draw.io](diagrams/dfd-context/dfd-context.drawio) | [PNG](diagrams/dfd-context/dfd-context.png) · [SVG](diagrams/dfd-context/dfd-context.svg) |
+| DFD Level 0 | [Draw.io](diagrams/dfd-level-0/dfd-level-0.drawio) | [PNG](diagrams/dfd-level-0/dfd-level-0.png) · [SVG](diagrams/dfd-level-0/dfd-level-0.svg) |
+| DFD Level 1 | [Draw.io](diagrams/dfd-level-1/dfd-level-1.drawio) | [PNG](diagrams/dfd-level-1/dfd-level-1.png) · [SVG](diagrams/dfd-level-1/dfd-level-1.svg) |
+| Star Schema | [Draw.io](diagrams/star-schema/star-schema.drawio) | [PNG](diagrams/star-schema/star-schema.png) · [SVG](diagrams/star-schema/star-schema.svg) |
+| Use Case | [Draw.io](diagrams/use-case/use-case.drawio) | [PNG](diagrams/use-case/use-case.png) · [SVG](diagrams/use-case/use-case.svg) |
+| Class | [Draw.io](diagrams/class-diagram/class-diagram.drawio) | [PNG](diagrams/class-diagram/class-diagram.png) · [SVG](diagrams/class-diagram/class-diagram.svg) |
+| Activity | [Draw.io](diagrams/activity-diagram/activity-diagram.drawio) | [PNG](diagrams/activity-diagram/activity-diagram.png) · [SVG](diagrams/activity-diagram/activity-diagram.svg) |
+| ERD | [Draw.io](diagrams/erd/erd.drawio) | [PNG](diagrams/erd/erd.png) · [SVG](diagrams/erd/erd.svg) |
