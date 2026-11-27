@@ -1,0 +1,42 @@
+erDiagram
+    FACT_SURVEY_AGGREGATE }o--|| DIM_GENDER : "by gender"
+    FACT_SURVEY_AGGREGATE }o--|| DIM_COPING : "by coping"
+    FACT_SURVEY_AGGREGATE }o--|| DIM_COUNSELING : "by counseling"
+    FACT_SURVEY_AGGREGATE }o--|| DIM_SLEEP_BAND : "by sleep band"
+    FACT_SURVEY_AGGREGATE }o--|| DIM_AGE_GROUP : "by age group"
+    FACT_SURVEY_AGGREGATE }o--|| DIM_SUBSTANCE_USE : "by substance use"
+
+    FACT_SURVEY_AGGREGATE {
+        int gender_key FK
+        int coping_key FK
+        int counseling_key FK
+        int sleep_band_key FK
+        int age_group_key FK
+        int substance_use_key FK
+        int students
+        decimal avg_stress
+    }
+    DIM_GENDER {
+        int gender_key PK
+        string gender_label
+    }
+    DIM_COPING {
+        int coping_key PK
+        string coping_name
+    }
+    DIM_COUNSELING {
+        int counseling_key PK
+        string attendance
+    }
+    DIM_SLEEP_BAND {
+        int sleep_band_key PK
+        string sleep_band
+    }
+    DIM_AGE_GROUP {
+        int age_group_key PK
+        string age_group
+    }
+    DIM_SUBSTANCE_USE {
+        int substance_use_key PK
+        string coded_value
+    }

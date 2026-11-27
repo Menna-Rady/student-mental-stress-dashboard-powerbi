@@ -1,0 +1,27 @@
+classDiagram
+    class StudentResponse {
+        +int student_sk
+        +int age
+        +int gender_id
+        +int mental_stress_level
+        +validateRange() bool
+        +mapToFact() FactRow
+    }
+    class GenderDimension {
+        +int gender_id
+        +string gender_label
+    }
+    class FactSurveyAggregate {
+        +int gender_key
+        +int coping_key
+        +int students
+        +decimal avg_stress
+        +calculateWeightedStress() decimal
+    }
+    class DashboardPage {
+        +string page_name
+        +renderVisuals() void
+    }
+
+    StudentResponse --> GenderDimension : has
+    FactSurveyAggregate --> DashboardPage : feeds

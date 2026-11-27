@@ -1,0 +1,20 @@
+flowchart LR
+    Student((Student respondent))
+    Analyst((Data analyst))
+    Decision((University decision maker))
+
+    UC1(Provide survey response)
+    UC2(Prepare and validate data)
+    UC3(Build analytical model)
+    UC4(Analyse stress patterns)
+    UC5(View dashboard insights)
+
+    Student --> UC1
+    Analyst --> UC2
+    Analyst --> UC3
+    Analyst --> UC4
+    Decision --> UC5
+    UC1 --> UC2
+    UC2 --> UC3
+    UC3 --> UC4
+    UC4 --> UC5

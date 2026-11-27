@@ -1,0 +1,12 @@
+flowchart LR
+    S[Student response data] --> P1[1. Validate source]
+    P1 --> P2[2. Transform in Power Query]
+    P2 --> P3[3. Store normalized tables]
+    P3 --> P4[4. Build star schema]
+    P4 --> P5[5. Analyse and visualise]
+    P5 --> U[University decision maker]
+
+    P3 --> D1[(Normalized database)]
+    P4 --> D2[(Star schema)]
+    P5 --> D3[(Safe aggregate data)]
+    D3 --> P5

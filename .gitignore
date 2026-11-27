@@ -6,10 +6,14 @@
 
 # Private source data (never publish)
 *.pbix
+!dashboard/student-mental-stress-dashboard-safe.pbix
 *.csv
 !data/student_mental_stress_aggregated.csv
 !data/column_dictionary.csv
 !data/statistical_summary.csv
+
+# Private outputs from the proposed transformation example
+improvements/data/
 
 # Windows
 Thumbs.db
