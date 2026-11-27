@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net" version="24.0.0">
+  <diagram id="star-schema" name="Star Schema">
+    <mxGraphModel dx="1700" dy="850" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Proposed Star Schema — published aggregate groups only" style="text;html=1;strokeColor=none;fillColor=none;fontSize=18;fontStyle=1;fontColor=#1e3a5f;align=left;" vertex="1" parent="1">
+          <mxGeometry x="50" y="25" width="1500" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="fact" value="FACT_SURVEY_AGGREGATE&lt;br&gt;FK gender_key&lt;br&gt;FK coping_key&lt;br&gt;FK counseling_key&lt;br&gt;FK sleep_band_key&lt;br&gt;FK age_group_key&lt;br&gt;FK substance_use_key&lt;br&gt;students&lt;br&gt;avg_stress" style="swimlane;html=1;rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#1e3a5f;strokeWidth=1.5;fontSize=11;align=left;verticalAlign=top;startSize=28;swimlaneLine=1;swimlaneFillColor=#dbeafe;collapsible=0;spacingLeft=8;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="660" y="360" width="360" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_gender" value="DIM_GENDER&lt;br&gt;PK gender_key&lt;br&gt;gender_label" style="swimlane;html=1;rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#1e3a5f;strokeWidth=1.5;fontSize=11;align=left;verticalAlign=top;startSize=28;swimlaneLine=1;swimlaneFillColor=#dbeafe;collapsible=0;spacingLeft=8;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="60" y="110" width="250" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_coping" value="DIM_COPING&lt;br&gt;PK coping_key&lt;br&gt;coping_name" style="swimlane;html=1;rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#1e3a5f;strokeWidth=1.5;fontSize=11;align=left;verticalAlign=top;startSize=28;swimlaneLine=1;swimlaneFillColor=#dbeafe;collapsible=0;spacingLeft=8;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="60" y="300" width="250" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_counseling" value="DIM_COUNSELING&lt;br&gt;PK counseling_key&lt;br&gt;attendance" style="swimlane;html=1;rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#1e3a5f;strokeWidth=1.5;fontSize=11;align=left;verticalAlign=top;startSize=28;swimlaneLine=1;swimlaneFillColor=#dbeafe;collapsible=0;spacingLeft=8;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="60" y="490" width="250" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_sleep" value="DIM_SLEEP_BAND&lt;br&gt;PK sleep_band_key&lt;br&gt;sleep_band" style="swimlane;html=1;rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#1e3a5f;strokeWidth=1.5;fontSize=11;align=left;verticalAlign=top;startSize=28;swimlaneLine=1;swimlaneFillColor=#dbeafe;collapsible=0;spacingLeft=8;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="110" width="270" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_age" value="DIM_AGE_GROUP&lt;br&gt;PK age_group_key&lt;br&gt;age_group" style="swimlane;html=1;rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#1e3a5f;strokeWidth=1.5;fontSize=11;align=left;verticalAlign=top;startSize=28;swimlaneLine=1;swimlaneFillColor=#dbeafe;collapsible=0;spacingLeft=8;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="300" width="270" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_substance" value="DIM_SUBSTANCE_USE&lt;br&gt;PK substance_use_key&lt;br&gt;coded_value" style="swimlane;html=1;rounded=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#1e3a5f;strokeWidth=1.5;fontSize=11;align=left;verticalAlign=top;startSize=28;swimlaneLine=1;swimlaneFillColor=#dbeafe;collapsible=0;spacingLeft=8;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="490" width="270" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" value="1  →  0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#111827;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dim_gender" target="fact">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" value="1  →  0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#111827;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dim_coping" target="fact">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" value="1  →  0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#111827;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dim_counseling" target="fact">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" value="1  →  0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#111827;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dim_sleep" target="fact">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" value="1  →  0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#111827;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dim_age" target="fact">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" value="1  →  0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#111827;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dim_substance" target="fact">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sc1" value="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#111827;align=center;" vertex="1" parent="1">
+          <mxGeometry x="320" y="150" width="60" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="sc2" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#111827;align=center;" vertex="1" parent="1">
+          <mxGeometry x="650" y="150" width="60" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="sc3" value="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#111827;align=center;" vertex="1" parent="1">
+          <mxGeometry x="320" y="340" width="60" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="sc4" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#111827;align=center;" vertex="1" parent="1">
+          <mxGeometry x="650" y="340" width="60" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="sc5" value="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#111827;align=center;" vertex="1" parent="1">
+          <mxGeometry x="320" y="530" width="60" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="sc6" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#111827;align=center;" vertex="1" parent="1">
+          <mxGeometry x="650" y="530" width="60" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="sc7" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#111827;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="150" width="60" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="sc8" value="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#111827;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="150" width="60" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="sc9" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#111827;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="340" width="60" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="sc10" value="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#111827;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="340" width="60" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="sc11" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#111827;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="530" width="60" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="sc12" value="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#111827;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="530" width="60" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="grain" value="Grain: one row = one published group in data/student_mental_stress_aggregated.csv, not one student. Smallest published group = 60. Measures: Students = SUM(students); Average stress = weighted mean by students." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f3f4f6;strokeColor=#6b7280;strokeWidth=1;fontSize=12;fontColor=#111827;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="60" y="700" width="1580" height="96" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
