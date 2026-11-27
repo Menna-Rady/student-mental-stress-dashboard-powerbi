@@ -32,3 +32,7 @@ The screenshots were exported from the original Power BI report. They show only 
 ## Video
 
 The intro video is the original video from the project folder. It is published unchanged.
+
+## Responsible use
+
+This dashboard is for educational analysis only. It is not a medical diagnosis and it should not be used to assess or label any person's mental health. Do not use it for clinical decisions.

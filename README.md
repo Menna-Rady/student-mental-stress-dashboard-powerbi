@@ -164,7 +164,7 @@ A **flat table** is one wide list. Every row repeats the same kinds of informati
 
 A **star schema** is a common analytics design. One fact table holds the numbers we analyse, and small dimension tables hold labels such as student, coping method or health answer.
 
-I did **not** build a star schema in the original project. I kept the flat table and used helper columns. Today, I would improve it like this:
+I did **not** build a star schema in the original project. I kept the flat table and used helper columns. The diagram below is a **proposed future star schema**. It is not part of the original PBIX.
 
 ```mermaid
 erDiagram
@@ -204,7 +204,7 @@ erDiagram
     }
 ```
 
-This diagram shows a **possible future design**, not what is inside the published project.
+This is a proposed future model only. The published project does not contain these tables or relationships.
 
 ---
 
@@ -263,9 +263,22 @@ The dashboard has two data pages. Each page has its own real screenshot below. T
 
 ## 9. Key Insights
 
-All numbers below were recomputed from the original PBIX. The grouped views are in [`data/student_mental_stress_aggregated.csv`](data/student_mental_stress_aggregated.csv).
+There are two kinds of numbers here:
 
-**What the data shows**
+- **Original Power BI dashboard results** — the cards and charts shown in the screenshots.
+- **Additional Python analysis** — correlations and group tests calculated later from the original PBIX. These results are not visuals in the dashboard.
+
+The grouped averages and counts are in [`data/student_mental_stress_aggregated.csv`](data/student_mental_stress_aggregated.csv). The Python results are in [`data/statistical_summary.csv`](data/statistical_summary.csv).
+
+**From the original Power BI dashboard**
+
+- Gender stress averages: Not Specified **5.65**, Female **5.35**, Male **5.32**.
+- Coping counts: Reading **91**, Travelling **85**, Yoga **80**, Talking to Friends **60**.
+- Counseling: **373** attended, **387** did not.
+- Family mental health history: **384** Yes, **376** No.
+- Average social media by gender: Female **3.10**, Not Specified **3.06**, Male **2.99**.
+
+**Additional Python analysis**
 
 1. **No strong single driver.** The strongest correlation with Mental Stress Level is Relationship Stress at **r = -0.086** (Spearman **-0.087**). Study Hours is **r = -0.081** and Sleep is **r = +0.068**. These are small links.
 
@@ -275,7 +288,7 @@ All numbers below were recomputed from the original PBIX. The grouped views are 
 
 4. **Sleep bands show a pattern.** Students reporting **9-10 hours** average **5.83**, while **7-8 hours** average **5.10**. The bands were created for this analysis, not stored in the PBIX. The result is **p = 0.077**, above the corrected threshold.
 
-5. **Gender groups are close.** Not Specified **5.65**, Female **5.35**, Male **5.32**. The result is **p = 0.69**, so there is no clear difference.
+5. **Gender groups are close.** The dashboard averages above are close. The Python group test gives **p = 0.69**, so there is no clear difference.
 
 6. **Family history and medical condition show no clear signal.** Family history averages **5.36** for both Yes and No. Medical condition averages **5.45** for Yes and **5.29** for No. Results are **p = 0.99** and **p = 0.43**.
 
@@ -297,6 +310,8 @@ All numbers below were recomputed from the original PBIX. The grouped views are 
 ## 10. Recommendations
 
 These suggestions follow the data carefully. They are not cures.
+
+**Responsible use.** This dashboard is for educational analysis only. It is not a medical diagnosis and it should not be used to assess or label any person's mental health. Do not use it for clinical decisions.
 
 **For students**
 
@@ -339,10 +354,10 @@ Today I would remove the helper columns, add measures, and split labels into sma
 - **Power BI Desktop** — report pages, visuals and slicers.
 - **Power Query** — CSV load, type changes, gender label cleanup and helper columns.
 - **DAX** — not used in the original file; no measures or calculated columns.
-- **Python** — pandas, SciPy and PBIXRay to verify numbers and run tests.
+- **Python** — pandas, SciPy and PBIXRay to verify numbers and run tests. The results are published in [`data/statistical_summary.csv`](data/statistical_summary.csv).
 - **Mermaid** — the simple model diagram in section 6.
 - **GitHub** — project presentation and version control.
 
 **Design style:** deep navy, muted blue and warm cream, following the Velvet Data Atelier — Blue Evolution style.
 
-**Related files:** [privacy note](reports/privacy-and-publication-note.md) · [aggregated data](data/student_mental_stress_aggregated.csv) · [column dictionary](data/column_dictionary.csv) · [intro video](video/project-intro.mp4)
+**Related files:** [privacy note](reports/privacy-and-publication-note.md) · [aggregated data](data/student_mental_stress_aggregated.csv) · [statistical summary](data/statistical_summary.csv) · [column dictionary](data/column_dictionary.csv) · [intro video](video/project-intro.mp4)
