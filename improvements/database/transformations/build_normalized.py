@@ -4,12 +4,14 @@ The script never prints or saves the original Student ID. Output goes to
 `improvements/data/normalized_private/`, which is ignored by Git and is not
 published. Proposed improved design, not part of the original PBIX.
 """
+import os
 from pathlib import Path
 
 import pandas as pd
 from pbixray import PBIXRay
 
-SRC = Path(r"C:\Users\LENOVO\Downloads\report project\UNI Project.pbix")
+# The private PBIX path is supplied locally; it is never written to this repo.
+SRC = Path(os.environ.get("PRIVATE_PBIX_PATH", "UNI Project.pbix"))
 ROOT = Path(__file__).resolve().parents[2]
 PRIVATE = ROOT / "data" / "normalized_private"
 PRIVATE.mkdir(parents=True, exist_ok=True)
@@ -17,7 +19,7 @@ PRIVATE.mkdir(parents=True, exist_ok=True)
 TABLE = "Student_Mental_Stress_and_Coping_Mechanisms"
 df = PBIXRay(str(SRC)).get_table(TABLE)
 
-# Rename for readable v2 names. The original Student ID is dropped immediately.
+# Rename for readable proposed names. The original Student ID is dropped immediately.
 rename = {
     "Family Support  ": "family_support",
     "Academic Performance (GPA)": "gpa",
