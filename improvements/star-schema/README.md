@@ -4,6 +4,8 @@
 
 The original report used one flat table with 760 rows, 24 columns, no relationships and no DAX measures. The model below is a proposal for a safer, easier-to-extend aggregate report. It does not exist in the published Power BI file.
 
+**Kaggle source note:** Kaggle link: `<PASTE KAGGLE LINK HERE>`. Title: not verified. Author: not verified. License: not verified. The link is a placeholder, so the raw dataset was not downloaded and no raw file was added.
+
 ## Grain
 
 One row in `FACT_SURVEY_AGGREGATE` represents **one reported group**, not one student. The public groups are the rows in [`data/student_mental_stress_aggregated.csv`](../../data/student_mental_stress_aggregated.csv): overall, gender, age group, coping mechanism, counseling attendance, family history, medical condition, sleep band, study band, exercise band, social media band and substance use.

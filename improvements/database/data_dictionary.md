@@ -2,6 +2,8 @@
 
 This dictionary describes a **proposed normalized design**. It is based on the real columns in the original PBIX. It does not add invented survey questions or new source information.
 
+**Kaggle source note:** Kaggle link: `<PASTE KAGGLE LINK HERE>`. Title: not verified. Author: not verified. License: not verified. The link is a placeholder, so the raw dataset was not downloaded and no raw file was added.
+
 **Proposed improved design, not part of the original PBIX.**
 
 ## Original source table

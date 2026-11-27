@@ -24,6 +24,7 @@ This folder documents ideas I would use if I rebuilt the project today. It is **
 - The normalized `student_response` table is an **individual-level private design**. If the transformation script is run, its outputs go to `improvements/data/normalized_private/`, which is ignored by Git.
 - Published analysis uses only `data/student_mental_stress_aggregated.csv` and `data/statistical_summary.csv` in the repository root.
 - The surrogate `student_sk` is a new private key. It is not a published identifier and is not derived from the original ID.
+- **Kaggle source note:** Kaggle link: `<PASTE KAGGLE LINK HERE>`. Title: not verified. Author: not verified. License: not verified. The link is a placeholder, so the raw dataset was not downloaded and no raw file was added.
 
 ## Diagrams
 

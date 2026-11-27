@@ -18,6 +18,8 @@ This project uses mental-health-related student data, so I treated it as sensiti
 
 The original PBIX contains student IDs and individual mental-health-related answers. Because those answers remain unique even without the ID, the original file and the original CSV are **not published publicly**. The original files on the local computer were not changed.
 
+**Kaggle source note:** Kaggle link: `<PASTE KAGGLE LINK HERE>`. Title: not verified. Author: not verified. License: not verified. The supplied link is a placeholder; the raw dataset was not downloaded and no raw file was added because the link cannot be resolved and redistribution terms cannot be confirmed.
+
 This public repository contains only:
 
 - the unchanged intro video, plus an animated GIF generated from it;

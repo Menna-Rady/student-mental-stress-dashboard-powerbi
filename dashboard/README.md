@@ -11,6 +11,8 @@ What was removed or changed:
 - All 760 individual-level rows were replaced by **36 aggregate rows** across seven tables: `SafeKPI`, `SafeGender`, `SafeCoping`, `SafeCounseling`, `SafeFamilyHistory`, `SafeAge` and `SafeGPA`.
 - The safe file does not reference the private source CSV and contains no original student codes.
 
+**Kaggle source note:** Kaggle link: `<PASTE KAGGLE LINK HERE>`. Title: not verified. Author: not verified. License: not verified. The link is a placeholder, so the raw dataset was not downloaded and no raw file was added.
+
 What was kept:
 
 - The three original pages: **INTROPAGE**, **Page 1** and **Page2**.
