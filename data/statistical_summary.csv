@@ -1,0 +1,18 @@
+analysis,variable,metric,value,p_value,corrected_alpha,significant
+Correlation,Relationship Stress,Pearson r,-0.086,0.0171,NA,NA
+Correlation,Relationship Stress,Spearman rho,-0.087,0.0166,NA,NA
+Correlation,Study Hours Per Week,Pearson r,-0.081,0.0264,NA,NA
+Correlation,Study Hours Per Week,Spearman rho,-0.081,0.0262,NA,NA
+Correlation,Sleep Duration (Hours per night),Pearson r,0.068,0.0609,NA,NA
+Correlation,Sleep Duration (Hours per night),Spearman rho,0.066,0.0692,NA,NA
+Group test,Gender,Kruskal-Wallis,NA,0.68566,0.00455,No
+Group test,Age Group,Kruskal-Wallis,NA,0.47045,0.00455,No
+Group test,Stress Coping Mechanisms,Kruskal-Wallis,NA,0.26168,0.00455,No
+Group test,Counseling Attendance,Welch t-test,NA,0.17333,0.00455,No
+Group test,Family Mental Health History,Welch t-test,NA,0.98909,0.00455,No
+Group test,Medical Condition,Welch t-test,NA,0.42549,0.00455,No
+Group test,Sleep Band,Kruskal-Wallis,NA,0.07664,0.00455,No
+Group test,Study Band,Kruskal-Wallis,NA,0.28675,0.00455,No
+Group test,Exercise Band,Kruskal-Wallis,NA,0.14267,0.00455,No
+Group test,Social Media Band,Kruskal-Wallis,NA,0.73932,0.00455,No
+Group test,Substance Use,Kruskal-Wallis,NA,0.84844,0.00455,No

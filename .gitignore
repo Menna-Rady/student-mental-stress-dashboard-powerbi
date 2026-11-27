@@ -9,6 +9,7 @@
 *.csv
 !data/student_mental_stress_aggregated.csv
 !data/column_dictionary.csv
+!data/statistical_summary.csv
 
 # Windows
 Thumbs.db
