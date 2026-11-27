@@ -2,7 +2,8 @@
   <h1>Student Mental Stress Dashboard</h1>
   <p><em>A first Power BI project about student mental stress and coping</em></p>
   <p>Capital University in Cairo, Egypt</p>
-  <p><a href="video/project-intro.mp4"><strong>▶ Watch the project intro video (MP4)</strong></a></p>
+  <img src="video/project-intro.gif" width="100%">
+  <p><a href="video/project-intro.mp4"><strong>▶ Watch or download the original intro video (MP4)</strong></a></p>
 </div>
 
 ---
@@ -21,6 +22,7 @@
 10. [Recommendations](#10-recommendations)
 11. [What I Learned](#11-what-i-learned)
 12. [Tools & Technologies](#12-tools--technologies)
+13. [Proposed Improved Design Diagrams](#13-proposed-improved-design-diagrams)
 
 ---
 
@@ -30,7 +32,7 @@ This repository presents my **first Power BI project**. It is an interactive rep
 
 The project looks at one question in a simple way: **how do students rate their stress, and what patterns can we see in the data?** The report has two data pages with KPI cards, gauges, charts and slicers.
 
-The introduction is a **video only**. There is no static intro page image in this presentation. You can watch the video at the top of this page or open [`video/project-intro.mp4`](video/project-intro.mp4) directly.
+The introduction in this README is an **animated GIF** made from the original project video. It is the only intro visual here: no static intro screenshot, cover image or substitute image is used. The GIF is **960 × 540, 12 fps and 1.71 MB**, with an optimized colour palette. The unchanged source video is [`video/project-intro.mp4`](video/project-intro.mp4), linked under the GIF above.
 
 The two images in this README are real exports of the two dashboard pages. They were captured from the original Power BI project.
 
@@ -139,10 +141,12 @@ All preparation steps below are verifiable in the Power Query code inside the PB
 2. The first row was promoted to column headers.
 3. Data types were set: numbers for numeric answers and text for labels.
 4. Six gender labels were replaced with one label, **Not Specified**: Genderfluid, Agender, Bigender, Polygender, Genderqueer and Non-binary.
-5. Four helper columns were added: `total male`, `total female`, `Not Specified` and `Custom`.
+5. Four helper columns were added: `total male`, `total female`, `Not Specified` and `Custom`. `Custom` is the sum of the three gender flags, so it is 1 on every row after the label cleanup.
 6. The helper columns were set to whole-number types.
 
-I also checked the loaded model: there were **0 missing cells**, **0 full duplicate rows** and **0 duplicate student IDs**.
+I checked the **Power Query M code directly** in the original PBIX. `Student ID` was promoted as a header, given the text type and **kept** in the table. There is no `Table.RemoveColumns` step for it and no anonymising step. It was also used as a slicer in the original report. I did not remove it from the original project; I simply did not publish the original file.
+
+I also checked the loaded model: there were **0 missing cells**, **0 full duplicate rows** and **0 duplicate student IDs**. All 760 rows remain unique even when `Student ID` is excluded, which is why the original file and CSV are private.
 
 No other cleaning is claimed. The published [`data/student_mental_stress_aggregated.csv`](data/student_mental_stress_aggregated.csv) was created later, outside Power BI, as a **safe aggregate** for this repository. It contains group counts and averages only.
 
@@ -158,69 +162,40 @@ The original PBIX uses **one flat table**. It has:
 - **0 calculated columns**.
 - **3 pages**: INTROPAGE, Page 1 and Page2.
 
-A **flat table** is one wide list. Every row repeats the same kinds of information. It is easy to start with, but repeated values can make changes harder.
+A **flat table** is one wide list: every row repeats the same kinds of information. It was the fastest way for me to build cards and charts when I was learning, but I now see it as a **learning mistake in data design**. The derived gender flags and repeated labels were stored beside the responses instead of being handled by a model or measures.
 
-**Normalization** is a data-design idea. It means splitting a wide list into smaller tables, each about one thing, and joining them with keys. It reduces repeated information. It is **not** a mandatory Power Query rule just because data starts in one sheet.
+**Normalization** means splitting a wide list into smaller tables, each about one thing, and joining them with keys. Here is how the original table compares with the three common normal forms:
 
-A **star schema** is a common analytics design. One fact table holds the numbers we analyse, and small dimension tables hold labels such as student, coping method or health answer.
+| Normal form | Plain-English rule | What the original table does |
+| --- | --- | --- |
+| **1NF** | One value per cell, and a key identifies each row. | Mostly satisfied: each cell holds one value and `Student ID` is unique on every row. The weakness is repetition, not multi-valued cells. |
+| **2NF** | Satisfies 1NF, and every non-key column depends on the **whole** key. | With a single-column key (`Student ID`), a partial dependency is not really possible, so 2NF is effectively satisfied once 1NF is met. It does not fix the redundancy here. |
+| **3NF** | Satisfies 2NF, and non-key columns do **not** depend on another non-key column. | This is the practical issue: `total male`, `total female` and `Not Specified` are derived from `Gender`, and labels such as coping method and counseling answer are repeated in every row instead of living in small lookup tables. |
 
-I did **not** build a star schema in the original project. I kept the flat table and used helper columns. The diagram below is a **proposed future star schema**. It is not part of the original PBIX.
+A **star schema** is a different, analytics-friendly design. A fact table holds the numbers we analyse and small dimension tables hold labels such as gender, coping method, counseling answer or age group.
 
-```mermaid
-erDiagram
-    FACT_SURVEY ||--o| DIM_STUDENT : "answered by"
-    FACT_SURVEY ||--o| DIM_COPING : "uses"
-    FACT_SURVEY ||--o| DIM_HEALTH : "records"
-    FACT_SURVEY ||--o| DIM_COUNSELING : "attends"
+**Proposed improved design, not part of the original PBIX.** The normalized design in [`improvements/database`](improvements/database) would replace the flat table with a private `student_response` fact and small dimension tables. It uses a new surrogate `student_sk`, not the original `Student ID`, and individual rows are never published. The star schema in [`improvements/star-schema`](improvements/star-schema) would use aggregate rows with a grain of one row per reported group and measures for `students` and `avg_stress`. None of these tables, keys, relationships or measures exist in the original PBIX.
 
-    FACT_SURVEY {
-        int answer_id PK
-        int student_id FK
-        int coping_id FK
-        int health_id FK
-        int counseling_id FK
-        int mental_stress_level
-        int gpa
-        int sleep_hours
-    }
-    DIM_STUDENT {
-        int student_id PK
-        int age
-        string gender
-    }
-    DIM_COPING {
-        int coping_id PK
-        string coping_name
-    }
-    DIM_HEALTH {
-        int health_id PK
-        string medical_condition
-        string family_mental_health_history
-        int substance_use
-    }
-    DIM_COUNSELING {
-        int counseling_id PK
-        string attendance
-    }
-```
-
-This is a proposed future model only. The published project does not contain these tables or relationships.
+The seven proposed design diagrams are shown in [section 13](#13-proposed-improved-design-diagrams).
 
 ---
 
 ## 7. Dashboard Preview
 
-The presentation uses the **actual intro video** at the top of this page. No intro screenshot, static cover image or duplicate cover image is used.
+The presentation uses the **animated GIF made from the actual intro video** at the top of this page. It is the only intro visual here. No intro screenshot, static cover image or substitute image is used.
 
 The dashboard has two data pages. Each page has its own real screenshot below. The screenshots were exported from Power BI Desktop with all charts and cards visible.
 
-- [`video/project-intro.mp4`](video/project-intro.mp4) — original intro video.
+- [`video/project-intro.gif`](video/project-intro.gif) — animated intro, generated from the original MP4.
+- [`video/project-intro.mp4`](video/project-intro.mp4) — unchanged original intro video.
 - [`screenshots/dashboard-page-01.png`](screenshots/dashboard-page-01.png) — full Page 1.
 - [`screenshots/dashboard-page-02.png`](screenshots/dashboard-page-02.png) — full Page2.
 
 ---
 
 ## 8. Dashboard Pages Explained
+
+The screenshots below are authentic exports of the **original** report, so they still show its Student ID slicers. The published [safe PBIX](dashboard/student-mental-stress-dashboard-safe.pbix) removes those two slicers but keeps the page layout, remaining visuals and displayed group-level numbers.
 
 ### Page 1 — Stress, coping and daily habits
 
@@ -253,11 +228,11 @@ The dashboard has two data pages. Each page has its own real screenshot below. T
 - *Sum of Student by Counseling Attendance* shows **387 No (50.92%)** and **373 Yes (49.08%)**.
 - *Sum of Student by Family Mental Health History* shows **384 Yes (50.53%)** and **376 No (49.47%)**.
 - *Count of Student by Age* shows the age distribution. The largest bars are around the early twenties, with counts of about **70 to 72** in those age values.
-- *Average of Social Media by gender* shows **3.10** for Female, **3.06** for Not Specified and **2.99** for Male.
+- A treemap titled *Avg. of Social Media(Per hour)* is actually bound to **Diet Quality** in the PBIX, with an overall average of **3.04**. I do not treat that title as social-media evidence. The separate social-media gauge shows **4.23 hours per day**.
 
 **Slicers.** Student ID, Gender, Age and GPA can filter the page.
 
-**What a reader can learn.** This page helps a decision-maker see that counseling attendance is almost evenly split and that social media averages are very close across gender groups. It supports questions, not final answers.
+**What a reader can learn.** This page helps a decision-maker see that counseling attendance and family mental health history are almost evenly split in this file. It supports questions, not final answers.
 
 ---
 
@@ -276,7 +251,7 @@ The grouped averages and counts are in [`data/student_mental_stress_aggregated.c
 - Coping counts: Reading **91**, Travelling **85**, Yoga **80**, Talking to Friends **60**.
 - Counseling: **373** attended, **387** did not.
 - Family mental health history: **384** Yes, **376** No.
-- Average social media by gender: Female **3.10**, Not Specified **3.06**, Male **2.99**.
+- The treemap titled *Avg. of Social Media(Per hour)* is bound to Diet Quality; its overall value is **3.04**. This is a verified title/binding mismatch in the original report, not a social-media result.
 
 **Additional Python analysis**
 
@@ -335,17 +310,27 @@ These suggestions follow the data carefully. They are not cures.
 
 ## 11. What I Learned
 
-This was my first Power BI project, made about one month after I started learning. I was still learning data preparation and data modeling.
+This was my **first Power BI project**, made about **one month after I started learning Power BI**. I knew enough to load a CSV, clean a few labels, place visuals, add slicers and use a custom video visual. I did not yet know how to design a model.
 
-I stored everything in **one sheet** and used helper columns instead of DAX measures. That produced a working report, but I later realised the model could be better.
+The main mistake was storing everything in **one flat table**. I used `total male`, `total female`, `Not Specified` and `Custom` because I had not learned DAX measures yet. The report worked, so at the time it felt finished. Looking back, it was a useful first report but not a good data design.
 
-I learned three simple ideas:
+What I understand now:
 
-- A **flat table** is easy to begin with, but it repeats information.
-- **Normalization** is a design choice that can reduce repeated data. It is not a rule forced by Power Query.
-- A **star schema** can make analysis easier when the data grows.
+- **1NF** asks for one value per cell and an identifying key. The original table mostly meets this: `Student ID` is unique on every row.
+- **2NF** adds that every non-key column must depend on the whole key. With one key column, there is no partial-key dependency to remove here, so 2NF is effectively satisfied. It is not the main weakness.
+- **3NF** removes dependencies between non-key columns. The original gender flags depend on `Gender`, and repeated text labels should have been looked up from small dimension tables. That is the part I would fix first.
+- A **star schema** is easier to extend than one wide table once there are more groups, measures or pages.
 
-Today I would remove the helper columns, add measures, and split labels into small related tables. I would also add an Insights page that shows the corrected test results in plain English. I did not do these things in the original file, and I do not claim that I did.
+I want to be clear about what is old and what is new:
+
+| Original project (made then) | New work in this repository (added now) |
+| --- | --- |
+| One flat table, helper columns, no DAX measures, no relationships. | A written explanation of 1NF, 2NF and 3NF applied to that table. |
+| Real two-page dashboard and the original intro video. | An animated GIF generated from that video and this README. |
+| Original PBIX with `Student ID` and 760 individual rows, kept private. | A privacy-safe aggregate PBIX with no IDs and no individual rows. |
+| No star schema or normalized database. | Proposed SQL schema, data dictionary, transformation script, star-schema explanation and seven diagrams. |
+
+I did **not** rebuild or replace the original report with a v2 product. The proposed design files are documentation and examples only.
 
 ---
 
@@ -355,9 +340,59 @@ Today I would remove the helper columns, add measures, and split labels into sma
 - **Power Query** — CSV load, type changes, gender label cleanup and helper columns.
 - **DAX** — not used in the original file; no measures or calculated columns.
 - **Python** — pandas, SciPy and PBIXRay to verify numbers and run tests. The results are published in [`data/statistical_summary.csv`](data/statistical_summary.csv).
-- **Mermaid** — the simple model diagram in section 6.
+- **Mermaid** — the seven proposed design diagrams in section 13.
 - **GitHub** — project presentation and version control.
 
 **Design style:** deep navy, muted blue and warm cream, following the Velvet Data Atelier — Blue Evolution style.
 
-**Related files:** [privacy note](reports/privacy-and-publication-note.md) · [aggregated data](data/student_mental_stress_aggregated.csv) · [statistical summary](data/statistical_summary.csv) · [column dictionary](data/column_dictionary.csv) · [intro video](video/project-intro.mp4)
+**Related files:** [privacy note](reports/privacy-and-publication-note.md) · [safe aggregate PBIX](dashboard/student-mental-stress-dashboard-safe.pbix) · [aggregated data](data/student_mental_stress_aggregated.csv) · [statistical summary](data/statistical_summary.csv) · [column dictionary](data/column_dictionary.csv) · [animated intro](video/project-intro.gif) · [intro video](video/project-intro.mp4) · [proposed improvements](improvements/README.md)
+
+---
+
+## 13. Proposed Improved Design Diagrams
+
+These diagrams describe the **proposed improved design only**. They are documentation for a possible future rebuild; they are not screenshots of the original dashboard and they do not describe tables or relationships that exist in the original PBIX.
+
+### 13.1 Star Schema
+
+![Proposed star schema](improvements/diagrams/star-schema/star-schema.png)
+
+**Proposed improved design, not part of the original PBIX.** Source: [Mermaid](improvements/diagrams/star-schema/star-schema.mmd) · [SVG](improvements/diagrams/star-schema/star-schema.svg) · [explanation](improvements/star-schema/README.md)
+
+### 13.2 Use Case
+
+![Proposed use case diagram](improvements/diagrams/use-case/use-case.png)
+
+**Proposed improved design, not part of the original PBIX.** Source: [Mermaid](improvements/diagrams/use-case/use-case.mmd) · [SVG](improvements/diagrams/use-case/use-case.svg)
+
+### 13.3 DFD Level 0
+
+![Proposed level 0 data flow diagram](improvements/diagrams/dfd-level-0/dfd-level-0.png)
+
+**Proposed improved design, not part of the original PBIX.** Source: [Mermaid](improvements/diagrams/dfd-level-0/dfd-level-0.mmd) · [SVG](improvements/diagrams/dfd-level-0/dfd-level-0.svg)
+
+### 13.4 DFD Level 1
+
+![Proposed level 1 data flow diagram](improvements/diagrams/dfd-level-1/dfd-level-1.png)
+
+**Proposed improved design, not part of the original PBIX.** Source: [Mermaid](improvements/diagrams/dfd-level-1/dfd-level-1.mmd) · [SVG](improvements/diagrams/dfd-level-1/dfd-level-1.svg)
+
+### 13.5 Class Diagram
+
+![Proposed class diagram](improvements/diagrams/class-diagram/class-diagram.png)
+
+**Proposed improved design, not part of the original PBIX.** Source: [Mermaid](improvements/diagrams/class-diagram/class-diagram.mmd) · [SVG](improvements/diagrams/class-diagram/class-diagram.svg)
+
+### 13.6 Activity Diagram
+
+![Proposed activity diagram](improvements/diagrams/activity-diagram/activity-diagram.png)
+
+**Proposed improved design, not part of the original PBIX.** Source: [Mermaid](improvements/diagrams/activity-diagram/activity-diagram.mmd) · [SVG](improvements/diagrams/activity-diagram/activity-diagram.svg)
+
+### 13.7 Entity Relationship Diagram
+
+![Proposed entity relationship diagram](improvements/diagrams/erd/erd.png)
+
+**Proposed improved design, not part of the original PBIX.** Source: [Mermaid](improvements/diagrams/erd/erd.mmd) · [SVG](improvements/diagrams/erd/erd.svg)
+
+The underlying schema and dictionary are in [`improvements/database`](improvements/database). The transformation example reads a **private** source and writes only to an ignored local folder; no individual rows are published.
