@@ -1,0 +1,60 @@
+<mxfile host="app.diagrams.net" agent="claude" version="24.0.0">
+<diagram id="DFD-Level0" name="DFD-Level0">
+<mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1720" pageHeight="720" math="0" shadow="0">
+<root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="t" value="Level 0 DFD — Student Mental Stress Analytics" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;fontColor=#222222;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="30" y="15" width="900" height="24" as="geometry"/></mxCell>
+<mxCell id="E1" value="Student" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1F5FA8;strokeWidth=2;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="30" y="110" width="130" height="60" as="geometry"/></mxCell>
+<mxCell id="P1" value="&lt;b&gt;1.0&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#B7791F&quot;&gt;Collect Survey&lt;br&gt;Responses" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B7791F;strokeWidth=2;fontSize=13;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="290" y="80" width="170" height="120" as="geometry"/></mxCell>
+<mxCell id="D1" value="" style="group" vertex="1" connectable="1" parent="1"><mxGeometry x="590" y="115" width="170" height="50" as="geometry"/></mxCell>
+<mxCell id="D1_id" value="D1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#333333;strokeWidth=2;fontStyle=1;fontSize=13;" vertex="1" parent="D1"><mxGeometry x="0" y="0" width="40" height="50" as="geometry"/></mxCell>
+<mxCell id="D1_b" value="Response File" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;top=1;bottom=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=13;" vertex="1" parent="D1"><mxGeometry x="40" y="0" width="130" height="50" as="geometry"/></mxCell>
+<mxCell id="P2" value="&lt;b&gt;2.0&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#B7791F&quot;&gt;Prepare and&lt;br&gt;Analyze Data" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B7791F;strokeWidth=2;fontSize=13;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="890" y="80" width="170" height="120" as="geometry"/></mxCell>
+<mxCell id="D3" value="" style="group" vertex="1" connectable="1" parent="1"><mxGeometry x="1190" y="80" width="170" height="50" as="geometry"/></mxCell>
+<mxCell id="D3_id" value="D3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#333333;strokeWidth=2;fontStyle=1;fontSize=13;" vertex="1" parent="D3"><mxGeometry x="0" y="0" width="40" height="50" as="geometry"/></mxCell>
+<mxCell id="D3_b" value="Statistical Summary" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;top=1;bottom=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=13;" vertex="1" parent="D3"><mxGeometry x="40" y="0" width="130" height="50" as="geometry"/></mxCell>
+<mxCell id="D2" value="" style="group" vertex="1" connectable="1" parent="1"><mxGeometry x="1190" y="150" width="170" height="50" as="geometry"/></mxCell>
+<mxCell id="D2_id" value="D2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#333333;strokeWidth=2;fontStyle=1;fontSize=13;" vertex="1" parent="D2"><mxGeometry x="0" y="0" width="40" height="50" as="geometry"/></mxCell>
+<mxCell id="D2_b" value="Aggregate Table" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;top=1;bottom=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=13;" vertex="1" parent="D2"><mxGeometry x="40" y="0" width="130" height="50" as="geometry"/></mxCell>
+<mxCell id="P3" value="&lt;b&gt;3.0&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#B7791F&quot;&gt;Build&lt;br&gt;Dashboard" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B7791F;strokeWidth=2;fontSize=13;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="1490" y="80" width="170" height="120" as="geometry"/></mxCell>
+<mxCell id="E2" value="Stakeholder" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1F5FA8;strokeWidth=2;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="1510" y="330" width="130" height="60" as="geometry"/></mxCell>
+<mxCell id="E3" value="Data Analyst" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1F5FA8;strokeWidth=2;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="30" y="440" width="130" height="70" as="geometry"/></mxCell>
+<mxCell id="P4" value="&lt;b&gt;4.0&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#B7791F&quot;&gt;Export Aggregate&lt;br&gt;Data" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B7791F;strokeWidth=2;fontSize=13;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="500" y="540" width="170" height="90" as="geometry"/></mxCell>
+<mxCell id="n" value="Balance with Context: boundary = 2 inputs (Survey answers, Validation rules) / 2 outputs (Dashboard insights, Aggregate extracts) — identical names. Process 2.0 is decomposed in Level 1.&lt;br&gt;Proposed improved design, not part of the original PBIX." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="30" y="650" width="1500" height="40" as="geometry"/></mxCell>
+<mxCell id="e1" value="Survey&lt;br&gt;answers" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="E1" target="P1">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="160" y="140"/><mxPoint as="targetPoint" x="290" y="140"/>
+</mxGeometry></mxCell>
+<mxCell id="e2" value="Raw&lt;br&gt;responses" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="P1" target="D1">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="460" y="140"/><mxPoint as="targetPoint" x="590" y="140"/>
+</mxGeometry></mxCell>
+<mxCell id="e3" value="Response&lt;br&gt;file" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="D1" target="P2">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="760" y="140"/><mxPoint as="targetPoint" x="890" y="140"/>
+</mxGeometry></mxCell>
+<mxCell id="e4" value="Test&lt;br&gt;results" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.2083;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="P2" target="D3">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="1060" y="105"/><mxPoint as="targetPoint" x="1190" y="105"/>
+</mxGeometry></mxCell>
+<mxCell id="e5" value="Aggregate&lt;br&gt;groups" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.7917;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="P2" target="D2">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="1060" y="175"/><mxPoint as="targetPoint" x="1190" y="175"/>
+</mxGeometry></mxCell>
+<mxCell id="e6" value="Test&lt;br&gt;summary" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.2083;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="D3" target="P3">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="1360" y="105"/><mxPoint as="targetPoint" x="1490" y="105"/>
+</mxGeometry></mxCell>
+<mxCell id="e7" value="Group&lt;br&gt;averages" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.7917;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="D2" target="P3">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="1360" y="175"/><mxPoint as="targetPoint" x="1490" y="175"/>
+</mxGeometry></mxCell>
+<mxCell id="e8" value="Dashboard&lt;br&gt;insights" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="P3" target="E2">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="1575" y="200"/><mxPoint as="targetPoint" x="1575" y="330"/>
+</mxGeometry></mxCell>
+<mxCell id="e9" value="Validation rules" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.2857;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="E3" target="P2">
+<mxGeometry x="-0.3" relative="1" as="geometry"><mxPoint as="sourcePoint" x="160" y="460"/><mxPoint as="targetPoint" x="975" y="200"/>
+<Array as="points"><mxPoint x="975" y="460"/></Array>
+</mxGeometry></mxCell>
+<mxCell id="e10" value="Extract data" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="D2" target="P4">
+<mxGeometry x="0.4" relative="1" as="geometry"><mxPoint as="sourcePoint" x="1275" y="200"/><mxPoint as="targetPoint" x="670" y="585"/>
+<Array as="points"><mxPoint x="1275" y="585"/></Array>
+</mxGeometry></mxCell>
+<mxCell id="e11" value="Aggregate extracts" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="P4" target="E3">
+<mxGeometry x="-0.2" relative="1" as="geometry"><mxPoint as="sourcePoint" x="500" y="585"/><mxPoint as="targetPoint" x="95" y="510"/>
+<Array as="points"><mxPoint x="95" y="585"/></Array>
+</mxGeometry></mxCell>
+</root></mxGraphModel></diagram>
+</mxfile>

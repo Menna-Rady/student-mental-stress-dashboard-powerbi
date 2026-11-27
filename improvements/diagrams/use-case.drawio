@@ -1,0 +1,51 @@
+<mxfile host="app.diagrams.net" agent="claude" version="24.0.0">
+<diagram id="UseCase" name="UseCase">
+<mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="720" math="0" shadow="0">
+<root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="t" value="Use Case Diagram — Student Mental Stress Analytics" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;fontColor=#222222;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="30" y="10" width="900" height="24" as="geometry"/></mxCell>
+<mxCell id="B" value="Student Stress Analytics System" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="330" y="40" width="720" height="640" as="geometry"/></mxCell>
+<mxCell id="A1" value="Student" style="shape=umlActor;verticalLabelPosition=middle;labelPosition=left;verticalAlign=middle;align=right;html=1;outlineConnect=0;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="155" y="70" width="30" height="60" as="geometry"/></mxCell>
+<mxCell id="A2" value="Stakeholder" style="shape=umlActor;verticalLabelPosition=middle;labelPosition=left;verticalAlign=middle;align=right;html=1;outlineConnect=0;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="155" y="170" width="30" height="60" as="geometry"/></mxCell>
+<mxCell id="A3" value="Data Analyst" style="shape=umlActor;verticalLabelPosition=middle;labelPosition=left;verticalAlign=middle;align=right;html=1;outlineConnect=0;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="155" y="420" width="30" height="60" as="geometry"/></mxCell>
+<mxCell id="U1" value="Submit Survey Answers" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=12;" vertex="1" parent="1"><mxGeometry x="450.0" y="65" width="220" height="70" as="geometry"/></mxCell>
+<mxCell id="U2" value="View Dashboard" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=12;" vertex="1" parent="1"><mxGeometry x="450.0" y="165" width="220" height="70" as="geometry"/></mxCell>
+<mxCell id="U3" value="Validate Responses" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=12;" vertex="1" parent="1"><mxGeometry x="450.0" y="265" width="220" height="70" as="geometry"/></mxCell>
+<mxCell id="U4" value="Build Aggregate Table" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=12;" vertex="1" parent="1"><mxGeometry x="450.0" y="365" width="220" height="70" as="geometry"/></mxCell>
+<mxCell id="U5" value="Run Statistical Tests" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=12;" vertex="1" parent="1"><mxGeometry x="450.0" y="465" width="220" height="70" as="geometry"/></mxCell>
+<mxCell id="U6" value="Export Aggregate Extracts" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=12;" vertex="1" parent="1"><mxGeometry x="450.0" y="565" width="220" height="70" as="geometry"/></mxCell>
+<mxCell id="X1" value="Filter by Demographic" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=12;" vertex="1" parent="1"><mxGeometry x="785.0" y="165" width="230" height="70" as="geometry"/></mxCell>
+<mxCell id="X2" value="Remove Direct Identifier" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=12;" vertex="1" parent="1"><mxGeometry x="785.0" y="265" width="230" height="70" as="geometry"/></mxCell>
+<mxCell id="X3" value="Apply Bonferroni Correction" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=12;" vertex="1" parent="1"><mxGeometry x="785.0" y="465" width="230" height="70" as="geometry"/></mxCell>
+<mxCell id="n" value="Data Analyst is a specialisation of Stakeholder (hollow-triangle generalization): it can do everything a Stakeholder can. Proposed improved design, not part of the original PBIX." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="30" y="690" width="1000" height="20" as="geometry"/></mxCell>
+<mxCell id="e1" value="" style="endArrow=none;startArrow=none;strokeColor=#333333;strokeWidth=1.5;rounded=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1" source="A1" target="U1">
+<mxGeometry relative="1" as="geometry"><mxPoint as="sourcePoint" x="185.0" y="100.0"/><mxPoint as="targetPoint" x="450.0" y="100.0"/>
+</mxGeometry></mxCell>
+<mxCell id="e2" value="" style="endArrow=none;startArrow=none;strokeColor=#333333;strokeWidth=1.5;rounded=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1" source="A2" target="U2">
+<mxGeometry relative="1" as="geometry"><mxPoint as="sourcePoint" x="185.0" y="200.0"/><mxPoint as="targetPoint" x="450.0" y="200.0"/>
+</mxGeometry></mxCell>
+<mxCell id="e3" value="" style="endArrow=none;startArrow=none;strokeColor=#333333;strokeWidth=1.5;rounded=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1" source="A3" target="U3">
+<mxGeometry relative="1" as="geometry"><mxPoint as="sourcePoint" x="185.0" y="444.2307692307692"/><mxPoint as="targetPoint" x="489.8833218133284" y="326.96795314871986"/>
+</mxGeometry></mxCell>
+<mxCell id="e4" value="" style="endArrow=none;startArrow=none;strokeColor=#333333;strokeWidth=1.5;rounded=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1" source="A3" target="U4">
+<mxGeometry relative="1" as="geometry"><mxPoint as="sourcePoint" x="185.0" y="448.0769230769231"/><mxPoint as="targetPoint" x="457.97098789518145" y="413.08064257754086"/>
+</mxGeometry></mxCell>
+<mxCell id="e5" value="" style="endArrow=none;startArrow=none;strokeColor=#333333;strokeWidth=1.5;rounded=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1" source="A3" target="U5">
+<mxGeometry relative="1" as="geometry"><mxPoint as="sourcePoint" x="185.0" y="451.9230769230769"/><mxPoint as="targetPoint" x="457.97098789518145" y="486.91935742245914"/>
+</mxGeometry></mxCell>
+<mxCell id="e6" value="" style="endArrow=none;startArrow=none;strokeColor=#333333;strokeWidth=1.5;rounded=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1" source="A3" target="U6">
+<mxGeometry relative="1" as="geometry"><mxPoint as="sourcePoint" x="185.0" y="455.7692307692308"/><mxPoint as="targetPoint" x="489.8833218133284" y="573.0320468512801"/>
+</mxGeometry></mxCell>
+<mxCell id="e7" value="" style="endArrow=block;endFill=0;endSize=16;startArrow=none;strokeColor=#333333;strokeWidth=1.5;rounded=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="A3" target="A2">
+<mxGeometry relative="1" as="geometry"><mxPoint as="sourcePoint" x="170" y="420"/><mxPoint as="targetPoint" x="170" y="230"/>
+</mxGeometry></mxCell>
+<mxCell id="e8" value="«extend»" style="endArrow=open;endFill=0;endSize=10;strokeColor=#333333;strokeWidth=1.5;rounded=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1" source="X1" target="U2">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="785.0" y="200.0"/><mxPoint as="targetPoint" x="670.0" y="200.0"/>
+</mxGeometry></mxCell>
+<mxCell id="e9" value="«include»" style="endArrow=open;endFill=0;endSize=10;strokeColor=#333333;strokeWidth=1.5;rounded=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1" source="U3" target="X2">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="670.0" y="300.0"/><mxPoint as="targetPoint" x="785.0" y="300.0"/>
+</mxGeometry></mxCell>
+<mxCell id="e10" value="«include»" style="endArrow=open;endFill=0;endSize=10;strokeColor=#333333;strokeWidth=1.5;rounded=0;html=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1" source="U5" target="X3">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="670.0" y="500.0"/><mxPoint as="targetPoint" x="785.0" y="500.0"/>
+</mxGeometry></mxCell>
+</root></mxGraphModel></diagram>
+</mxfile>

@@ -1,0 +1,28 @@
+<mxfile host="app.diagrams.net" agent="claude" version="24.0.0">
+<diagram id="DFD-Context" name="DFD-Context">
+<mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="980" pageHeight="600" math="0" shadow="0">
+<root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="t" value="Context Diagram (Level −1) — Student Mental Stress Analytics" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;fontColor=#222222;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="30" y="15" width="700" height="24" as="geometry"/></mxCell>
+<mxCell id="E1" value="Student" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1F5FA8;strokeWidth=2;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="40" y="80" width="150" height="60" as="geometry"/></mxCell>
+<mxCell id="E2" value="Stakeholder" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1F5FA8;strokeWidth=2;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="780" y="80" width="150" height="60" as="geometry"/></mxCell>
+<mxCell id="E3" value="Data Analyst" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1F5FA8;strokeWidth=2;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="40" y="440" width="150" height="80" as="geometry"/></mxCell>
+<mxCell id="P0" value="&lt;b&gt;0&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#B7791F&quot;&gt;Student Stress&lt;br&gt;Analytics System" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B7791F;strokeWidth=2;fontSize=13;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="380" y="250" width="220" height="130" as="geometry"/></mxCell>
+<mxCell id="n" value="Rule check: one process (0), no data stores, noun-labelled flows. Boundary: 2 inputs (Survey answers, Validation rules) / 2 outputs (Dashboard insights, Aggregate extracts).&lt;br&gt;Proposed improved design, not part of the original PBIX." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="30" y="550" width="900" height="24" as="geometry"/></mxCell>
+<mxCell id="e1" value="Survey answers" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="E1" target="P0">
+<mxGeometry x="-0.3182" relative="1" as="geometry"><mxPoint as="sourcePoint" x="190" y="110"/><mxPoint as="targetPoint" x="490" y="250"/>
+<Array as="points"><mxPoint x="490" y="110"/></Array>
+</mxGeometry></mxCell>
+<mxCell id="e2" value="Dashboard insights" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.7727;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="P0" target="E2">
+<mxGeometry x="0.44" relative="1" as="geometry"><mxPoint as="sourcePoint" x="550" y="250"/><mxPoint as="targetPoint" x="780" y="110"/>
+<Array as="points"><mxPoint x="550" y="110"/></Array>
+</mxGeometry></mxCell>
+<mxCell id="e3" value="Validation rules" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.3182;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="E3" target="P0">
+<mxGeometry x="-0.4" relative="1" as="geometry"><mxPoint as="sourcePoint" x="190" y="460"/><mxPoint as="targetPoint" x="450" y="380"/>
+<Array as="points"><mxPoint x="450" y="460"/></Array>
+</mxGeometry></mxCell>
+<mxCell id="e4" value="Aggregate extracts" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.6818;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="P0" target="E3">
+<mxGeometry x="0.2" relative="1" as="geometry"><mxPoint as="sourcePoint" x="530" y="380"/><mxPoint as="targetPoint" x="190" y="500"/>
+<Array as="points"><mxPoint x="530" y="500"/></Array>
+</mxGeometry></mxCell>
+</root></mxGraphModel></diagram>
+</mxfile>

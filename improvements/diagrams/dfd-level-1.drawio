@@ -1,0 +1,51 @@
+<mxfile host="app.diagrams.net" agent="claude" version="24.0.0">
+<diagram id="DFD-Level1" name="DFD-Level1">
+<mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="700" math="0" shadow="0">
+<root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="t" value="Level 1 DFD — Decomposition of Process 2.0 (Prepare and Analyze Data)" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;fontColor=#222222;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="30" y="15" width="900" height="24" as="geometry"/></mxCell>
+<mxCell id="D1" value="" style="group" vertex="1" connectable="1" parent="1"><mxGeometry x="30" y="100" width="170" height="50" as="geometry"/></mxCell>
+<mxCell id="D1_id" value="D1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#333333;strokeWidth=2;fontStyle=1;fontSize=13;" vertex="1" parent="D1"><mxGeometry x="0" y="0" width="40" height="50" as="geometry"/></mxCell>
+<mxCell id="D1_b" value="Response File" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;top=1;bottom=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=13;" vertex="1" parent="D1"><mxGeometry x="40" y="0" width="130" height="50" as="geometry"/></mxCell>
+<mxCell id="E3" value="Data Analyst" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1F5FA8;strokeWidth=2;fontStyle=1;fontSize=13;" vertex="1" parent="1"><mxGeometry x="30" y="280" width="140" height="60" as="geometry"/></mxCell>
+<mxCell id="P21" value="&lt;b&gt;2.1&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#B7791F&quot;&gt;Validate&lt;br&gt;Responses" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B7791F;strokeWidth=2;fontSize=13;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="330" y="70" width="170" height="110" as="geometry"/></mxCell>
+<mxCell id="P22" value="&lt;b&gt;2.2&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#B7791F&quot;&gt;Normalize&lt;br&gt;Records" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B7791F;strokeWidth=2;fontSize=13;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="630" y="70" width="170" height="110" as="geometry"/></mxCell>
+<mxCell id="D4" value="" style="group" vertex="1" connectable="1" parent="1"><mxGeometry x="930" y="100" width="170" height="50" as="geometry"/></mxCell>
+<mxCell id="D4_id" value="D4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#333333;strokeWidth=2;fontStyle=1;fontSize=13;" vertex="1" parent="D4"><mxGeometry x="0" y="0" width="40" height="50" as="geometry"/></mxCell>
+<mxCell id="D4_b" value="Normalized Records" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;top=1;bottom=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=13;" vertex="1" parent="D4"><mxGeometry x="40" y="0" width="130" height="50" as="geometry"/></mxCell>
+<mxCell id="P23" value="&lt;b&gt;2.3&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#B7791F&quot;&gt;Compute&lt;br&gt;Aggregate Groups" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B7791F;strokeWidth=2;fontSize=13;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="930" y="300" width="170" height="110" as="geometry"/></mxCell>
+<mxCell id="P24" value="&lt;b&gt;2.4&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#B7791F&quot;&gt;Run Statistical&lt;br&gt;Tests" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B7791F;strokeWidth=2;fontSize=13;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="1230" y="300" width="170" height="110" as="geometry"/></mxCell>
+<mxCell id="D2" value="" style="group" vertex="1" connectable="1" parent="1"><mxGeometry x="930" y="500" width="170" height="50" as="geometry"/></mxCell>
+<mxCell id="D2_id" value="D2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#333333;strokeWidth=2;fontStyle=1;fontSize=13;" vertex="1" parent="D2"><mxGeometry x="0" y="0" width="40" height="50" as="geometry"/></mxCell>
+<mxCell id="D2_b" value="Aggregate Table" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;top=1;bottom=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=13;" vertex="1" parent="D2"><mxGeometry x="40" y="0" width="130" height="50" as="geometry"/></mxCell>
+<mxCell id="D3" value="" style="group" vertex="1" connectable="1" parent="1"><mxGeometry x="1230" y="500" width="170" height="50" as="geometry"/></mxCell>
+<mxCell id="D3_id" value="D3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#333333;strokeWidth=2;fontStyle=1;fontSize=13;" vertex="1" parent="D3"><mxGeometry x="0" y="0" width="40" height="50" as="geometry"/></mxCell>
+<mxCell id="D3_b" value="Statistical Summary" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;top=1;bottom=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=13;" vertex="1" parent="D3"><mxGeometry x="40" y="0" width="130" height="50" as="geometry"/></mxCell>
+<mxCell id="n" value="Balance with Level 0 process 2.0: 2 inputs (Response file, Validation rules) / 2 outputs (Aggregate groups, Test results) — same names as Level 0.&lt;br&gt;Sub-processes numbered 2.1–2.4; D4 is internal to this decomposition. Proposed improved design, not part of the original PBIX." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="30" y="600" width="1400" height="50" as="geometry"/></mxCell>
+<mxCell id="e1" value="Response&lt;br&gt;file" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="D1" target="P21">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="200" y="125"/><mxPoint as="targetPoint" x="330" y="125"/>
+</mxGeometry></mxCell>
+<mxCell id="e2" value="Validation rules" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="E3" target="P21">
+<mxGeometry x="-0.2" relative="1" as="geometry"><mxPoint as="sourcePoint" x="170" y="310"/><mxPoint as="targetPoint" x="415" y="180"/>
+<Array as="points"><mxPoint x="415" y="310"/></Array>
+</mxGeometry></mxCell>
+<mxCell id="e3" value="Valid&lt;br&gt;responses" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="P21" target="P22">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="500" y="125"/><mxPoint as="targetPoint" x="630" y="125"/>
+</mxGeometry></mxCell>
+<mxCell id="e4" value="Normalized&lt;br&gt;records" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="P22" target="D4">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="800" y="125"/><mxPoint as="targetPoint" x="930" y="125"/>
+</mxGeometry></mxCell>
+<mxCell id="e5" value="Records for&lt;br&gt;grouping" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="D4" target="P23">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="1015" y="150"/><mxPoint as="targetPoint" x="1015" y="300"/>
+</mxGeometry></mxCell>
+<mxCell id="e6" value="Records for testing" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="D4" target="P24">
+<mxGeometry x="-0.4" relative="1" as="geometry"><mxPoint as="sourcePoint" x="1100" y="125"/><mxPoint as="targetPoint" x="1315" y="300"/>
+<Array as="points"><mxPoint x="1315" y="125"/></Array>
+</mxGeometry></mxCell>
+<mxCell id="e7" value="Aggregate&lt;br&gt;groups" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="P23" target="D2">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="1015" y="410"/><mxPoint as="targetPoint" x="1015" y="500"/>
+</mxGeometry></mxCell>
+<mxCell id="e8" value="Test&lt;br&gt;results" style="endArrow=classic;endFill=1;endSize=8;strokeColor=#D81B8A;strokeWidth=2;rounded=0;fontColor=#222222;html=1;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="P24" target="D3">
+<mxGeometry x="0.0" relative="1" as="geometry"><mxPoint as="sourcePoint" x="1315" y="410"/><mxPoint as="targetPoint" x="1315" y="500"/>
+</mxGeometry></mxCell>
+</root></mxGraphModel></diagram>
+</mxfile>
